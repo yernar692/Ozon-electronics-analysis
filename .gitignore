@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+cookies.json
+.env
+*.har
+.ipynb_checkpoints/
+
+data/raw/
+
+*.pbix
